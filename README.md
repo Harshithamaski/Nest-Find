@@ -1,70 +1,125 @@
-# Getting Started with Create React App
+# 🏠 NestFind – Full Stack Rental Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+NestFind is a full-stack web application that allows users to list, search, and manage rental properties. It provides separate dashboards for property owners and tenants with a clean and responsive user interface.
 
-## Available Scripts
+---
+##  Features:
+### Authentication
 
-In the project directory, you can run:
+* User login and registration
+* Google OAuth login
+* Secure authentication using JWT
 
-### `npm start`
+###  Owner Dashboard
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* Add new properties with images
+* View and manage property listings
+* Handle booking requests
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+###  Tenant Dashboard
 
-### `npm test`
+* Browse available properties
+* Search and filter properties
+* View detailed property information
+* Wishlist feature
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+###  Booking System
 
-### `npm run build`
+* Tenants can request bookings
+* Owners can accept/reject requests
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### UI/UX
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Responsive design for all devices 📱
+* Loading spinners and toast notifications
+* Modern UI using Tailwind CSS
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🛠 Tech Stack:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Frontend
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* React (Vite)
+* Tailwind CSS
+* Axios
+* React Router
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Backend
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Node.js
+* Express.js
+* MongoDB Atlas
+* JWT Authentication
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+Nest-Find/
+│
+├── nestfind-frontend/    # React frontend
+├── config/               # Database configuration
+├── controllers/          # Business logic
+├── middleware/           # Authentication middleware
+├── models/               # MongoDB schemas
+├── routes/               # API routes
+├── uploads/              # Uploaded images (ignored in GitHub)
+├── app.js
+├── server.js
+├── package.json
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## ⚙️ Setup Instructions
 
-### Analyzing the Bundle Size
+### 1.Clone the Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```
+git clone https://github.com/your-username/nestfind.git
+cd nestfind
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 2.Backend Setup
 
-### Advanced Configuration
+```
+npm install
+npm run dev
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+### 3️. Frontend Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```
+cd nestfind-frontend
+npm install
+npm run dev
+```
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Environment Variables
+
+Create a `.env` file in the root/backend directory
+
+## 🚀 Future Improvements
+
+* Real-time chat between users 💬
+* Payment integration 💳
+* Notification system 🔔
+* Map integration 📍
+
+---
+##  Author
+
+**Harshitha Maski**
+
+---
+##  Support
+
+If you like this project, give it a ⭐ on GitHub!
